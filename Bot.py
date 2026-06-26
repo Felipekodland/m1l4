@@ -9,7 +9,8 @@ bot = commands.Bot(command_prefix='$', intents=intents)
 
 @bot.event
 async def on_ready():
-    print(f'Estamos logados como {bot.user}')
+    print(f'Conectado como {bot.user} (ID: {bot.user.id})')
+    print('------')
 
 @bot.command()
 async def oi(ctx):
@@ -19,7 +20,7 @@ async def bomdia(ctx):
     await ctx.send('Bom dia pra você também')
 @bot.command()
 async def bomtarde(ctx):
-    await ctx.send('Boa trade pra você também')
+    await ctx.send('Boa tarde pra você também')
 @bot.command()
 async def bomnoite(ctx):
     await ctx.send('Boa noite pra você também')
